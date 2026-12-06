@@ -1,0 +1,9 @@
+node_modules/
+dist/
+client/dist/
+.env
+.env.local
+*.log
+.DS_Store
+server/data/signals.local.json
+server/data/embeddings-cache.json

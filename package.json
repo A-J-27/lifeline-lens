@@ -1,0 +1,15 @@
+{
+  "name": "lifeline-lens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Multimodal AI assistant and community signal radar for real-world documents, medicines, and crop leaves",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "NODE_ENV=production npm --prefix server start",
+    "seed": "npm --prefix server run seed"
+  }
+}
