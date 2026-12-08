@@ -1,5 +1,9 @@
 # Lifeline Lens
 
+**Live site: <https://lifeline-lens.onrender.com/>** — free, no login, installable as a PWA on Android, iOS, and desktop.
+
+**Developer:** Ashish Anand ([@A-J-27](https://github.com/A-J-27))
+
 > Point your phone at any confusing real-world document or object (medicine strip, crop leaf, electricity bill, legal notice, government form), speak in your own language, and get a plain-language explanation, clear next steps, a confidence meter, and one-tap human escalation — while turning anonymized signals into a live community early-warning radar.
 
 ## Why Lifeline Lens?
@@ -24,6 +28,17 @@ Hundreds of millions of smartphone users still face dense English labels, comple
 - **Backend (`/server`):** Node.js + Express + `@google/genai` + `@supabase/supabase-js` + rate limiting (`60 req/min`) + 5 MB image cap
 - **Knowledge Base (`/knowledge`):** 32 plain-language markdown chunks covering medicine safety, crop diseases, Indian government schemes, and consumer/bill/legal guidance
 - **Database (`/supabase`):** Postgres `community_signals` schema (`supabase/schema.sql`)
+
+## Deployment (live)
+
+Hosted on **Render** as one Node web service — Express serves both the built PWA and `/api` from the same origin.
+
+- Blueprint: `render.yaml` (free plan, Singapore, health check `/api/health`)
+- Build: `npm install && npm --prefix client install && npm --prefix server install && npm run build`
+- Start: `npm start` (sets `NODE_ENV=production`)
+- Secrets are set in the Render dashboard, never committed: `GEMINI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`
+
+Push to `main` to redeploy automatically. Without a Gemini key the app runs in **Demo Fallback Mode** using the built-in curated samples.
 
 ## Local Setup
 
