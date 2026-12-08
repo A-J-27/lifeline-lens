@@ -6,7 +6,7 @@ services:
     name: lifeline-lens
     runtime: node
     plan: free
-    region: singapore
+    region: oregon
     buildCommand: npm install && npm --prefix client install && npm --prefix server install && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
