@@ -118,6 +118,30 @@ export default function App() {
 
         {view === 'radar' && <RadarPage t={t} />}
       </main>
+
+      <footer className="border-t border-stone-200 bg-white px-4 py-4">
+        <div className="max-w-3xl mx-auto flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-xs text-slate-600">
+          <p>
+            Built by{' '}
+            <a
+              href="https://github.com/A-J-27"
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold text-teal-800 hover:underline"
+            >
+              Ashish Anand (A-J-27)
+            </a>
+          </p>
+          <a
+            href="https://github.com/A-J-27/lifeline-lens"
+            target="_blank"
+            rel="noreferrer"
+            className="font-semibold text-teal-800 hover:underline"
+          >
+            Source code
+          </a>
+        </div>
+      </footer>
     </div>
   );
 }

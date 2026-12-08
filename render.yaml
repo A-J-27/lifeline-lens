@@ -1,0 +1,19 @@
+# Render Blueprint — deploys Lifeline Lens as a single Node web service.
+# Express serves the built PWA and the /api routes from the same origin,
+# so no CORS or client base-URL configuration is required.
+services:
+  - type: web
+    name: lifeline-lens
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install && npm --prefix client install && npm --prefix server install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Secrets are added in the Render dashboard (never committed):
+      #   GEMINI_API_KEY
+      #   SUPABASE_URL
+      #   SUPABASE_SERVICE_ROLE_KEY
