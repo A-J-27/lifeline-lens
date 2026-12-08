@@ -13,6 +13,8 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
+      - key: GEMINI_TIMEOUT_MS
+        value: "25000"
       # Secrets are added in the Render dashboard (never committed):
       #   GEMINI_API_KEY
       #   SUPABASE_URL

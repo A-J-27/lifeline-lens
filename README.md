@@ -1,6 +1,6 @@
 # Lifeline Lens
 
-**Live site: <https://lifeline-lens.onrender.com/>** — free, no login, installable as a PWA on Android, iOS, and desktop.
+**Live site: <https://lifeline-lens-live.onrender.com/>** — free, no login, installable as a PWA on Android, iOS, and desktop.
 
 **Developer:** Ashish Anand ([@A-J-27](https://github.com/A-J-27))
 
