@@ -34,7 +34,7 @@ Hundreds of millions of smartphone users still face dense English labels, comple
 Hosted on **Render** as one Node web service — Express serves both the built PWA and `/api` from the same origin.
 
 - Blueprint: `render.yaml` (free plan, Oregon US, health check `/api/health`)
-- Build: `npm install && npm --prefix client install && npm --prefix server install && npm run build`
+- Build: `npm install --include=dev && npm --prefix client install --include=dev && npm --prefix server install --include=dev && npm run build`
 - Start: `npm start` (sets `NODE_ENV=production`)
 - Secrets are set in the Render dashboard, never committed: `GEMINI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`
 
