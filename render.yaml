@@ -3,7 +3,7 @@
 # so no CORS or client base-URL configuration is required.
 services:
   - type: web
-    name: lifeline-lens
+    name: lifeline-lens-live
     runtime: node
     plan: free
     region: oregon
